@@ -1,0 +1,16 @@
+/* COLORS AND FONTS: change the look of the whole site here */
+:root{
+  --bg:#ffffff;       /* page background */
+  --alt:#fdf4f7;      /* alternating section background */
+  --ink:#3b2b36;      /* main text (warm plum) */
+  --mute:#75626f;     /* secondary text */
+  --accent:#c4487b;   /* main pink accent */
+  --accent-d:#a23467; /* darker pink (hover, labels) */
+  --blush:#fde8ef;    /* soft pink fills */
+  --line:#f1dce5;     /* borders */
+  --radius:20px;
+  --shadow:0 12px 30px -18px rgba(162,52,103,.42);
+  --font-display:"Fraunces",Georgia,"Times New Roman",serif;  /* big headings */
+  --font-head:"DM Sans","Segoe UI",system-ui,sans-serif;      /* small headings */
+  --font:"DM Sans","Segoe UI",system-ui,sans-serif;           /* body text */
+}

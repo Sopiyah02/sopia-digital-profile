@@ -1,0 +1,8 @@
+/* NAVIGATION BAR (top) */
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1000px;margin:auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-head);font-weight:700}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;font-size:14px}
+.links{display:flex;gap:22px;font-size:14px;font-weight:500;overflow-x:auto;white-space:nowrap}
+.links a{padding:6px 14px;border-radius:99px;color:var(--mute)}
+.links a:hover,.links a.active{color:var(--accent-d);background:var(--blush)}

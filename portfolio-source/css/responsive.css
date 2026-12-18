@@ -1,0 +1,8 @@
+/* PHONE AND TABLET LAYOUT (screens 800px wide or smaller) */
+@media(max-width:800px){
+  section{padding:54px 0}
+  .hero .wrap,.about,.contact{grid-template-columns:1fr;gap:32px}
+  .photo{order:-1;max-width:260px}
+  .hero{text-align:center}.lead{margin-left:auto;margin-right:auto}.stats{justify-content:center}
+  .logo span{display:none}
+}

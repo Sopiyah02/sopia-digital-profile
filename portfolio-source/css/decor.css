@@ -1,0 +1,53 @@
+/* DECORATION AND ANIMATION: gradients, tech strip, hover and scroll effects */
+/* --- hero background --- */
+.hero{position:relative;overflow:hidden;background:radial-gradient(620px 420px at 90% 6%,#fcdbe7 0%,transparent 70%),radial-gradient(520px 380px at 0% 100%,#fdeef3 0%,transparent 70%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ecbfd0 1.2px,transparent 1.3px);background-size:28px 28px;opacity:.45;-webkit-mask-image:linear-gradient(180deg,#000,transparent 80%);mask-image:linear-gradient(180deg,#000,transparent 80%)}
+.hero .wrap{position:relative}
+.grad{font-style:italic;background:linear-gradient(90deg,#d4558a,#a23467);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats>div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 22px;box-shadow:var(--shadow)}
+.stats b{background:linear-gradient(90deg,#d4558a,#a23467);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* --- scrolling tech strip --- */
+.marquee{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--accent-d);overflow:hidden;white-space:nowrap;padding:16px 0;font-family:var(--font-display);font-style:italic;font-size:20px}
+.track{display:inline-flex;animation:scroll 36s linear infinite}
+.track span{padding:0 22px}
+.track span:after{content:"\2726";margin-left:44px;color:#e7a1bc;font-style:normal;font-size:14px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* --- headings --- */
+.eyebrow:before{content:"";display:inline-block;width:26px;height:2px;background:var(--accent);vertical-align:middle;margin-right:10px}
+/* --- alternating sections --- */
+section.alt{position:relative;overflow:hidden}
+section.alt:before{content:"";position:absolute;right:-130px;top:-130px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,#fbd3e2,transparent 70%);opacity:.8}
+section .wrap{position:relative}
+/* --- cards --- */
+.card{transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 36px -20px rgba(162,52,103,.55)}
+.skills .card{position:relative;overflow:hidden}
+.skills .card:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#d4558a,#f6a9c6)}
+.ico{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;margin-right:10px;vertical-align:middle;background:linear-gradient(135deg,#e0679a,#b03a6e);box-shadow:0 6px 12px -6px #c4487b}
+.timeline article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;box-shadow:var(--shadow)}
+.timeline article:before{top:24px}
+.project ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.project li{padding-left:28px;position:relative}
+.project li:before{content:"\2713";position:absolute;left:0;top:2px;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;background:var(--blush);color:var(--accent-d);font-size:12px;font-weight:700}
+/* --- certificates --- */
+.cert{position:relative;overflow:hidden}
+.cert:hover{box-shadow:0 20px 36px -20px rgba(162,52,103,.55)}
+.cert img{transition:transform .4s}
+.cert:hover img{transform:scale(1.03)}
+.pill{position:absolute;z-index:1;top:12px;left:12px;background:rgba(255,255,255,.96);color:var(--accent-d);border-radius:99px;padding:2px 12px;font-size:12px;font-weight:700;box-shadow:0 4px 10px -4px rgba(0,0,0,.25)}
+/* --- contact panel --- */
+.contact{position:relative;overflow:hidden;background:linear-gradient(135deg,#d25a8a,#a23467);border-radius:26px;padding:40px;color:#fff;box-shadow:0 26px 50px -28px rgba(162,52,103,.7)}
+.contact:before{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.12)}
+.contact>*{position:relative}
+.contact p{color:#ffeaf2}
+.contact .btn{background:#fff;color:var(--accent-d);border-color:#fff}
+.contact .btn:hover{background:var(--blush)}
+/* --- footer --- */
+footer{border-top:0;position:relative}
+footer:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#d4558a,#f6a9c6,#d4558a)}
+/* --- scroll reveal (added by js/main.js) --- */
+.reveal{opacity:0}
+.reveal.in{opacity:1;animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@media(max-width:800px){.contact{padding:26px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.reveal{opacity:1}}
